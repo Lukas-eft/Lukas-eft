@@ -11,10 +11,6 @@ I am a student building web applications, desktop utilities, and interactive too
   <img src="https://streak-stats.demolab.com/?user=Lukas-eft&background=0d1117&ring=34d399&fire=34d399&currStreakLabel=f4f4f5&sideLabels=a1a1aa&currStreakNum=f4f4f5&sideNums=f4f4f5&dates=71717a&stroke=1f2937&hide_border=true" alt="Lukas-eft GitHub Streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Lukas-eft&show_icons=true&bg_color=0d1117&title_color=f4f4f5&text_color=a1a1aa&icon_color=34d399&hide_border=true" alt="Lukas-eft GitHub Stats" height="175" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lukas-eft&layout=compact&bg_color=0d1117&title_color=f4f4f5&text_color=a1a1aa&hide_border=true" alt="Lukas-eft Top Languages" height="175" />
-</div>
 
 ---
 
