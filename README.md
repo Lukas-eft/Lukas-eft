@@ -1,4 +1,4 @@
-# Lukas Eifertinger
+# Lukas 
 
 ### Student & Developer
 I am a student building web applications, desktop utilities, and interactive tools. My focus is on writing fast, reliable software with strong attention to performance and security.
@@ -24,6 +24,6 @@ I am a student building web applications, desktop utilities, and interactive too
 
 ### Contact & Copyright
 * **GitHub:** [github.com/Lukas-eft](https://github.com/Lukas-eft)
-* **Email:** [eifertingerlukas@gmail.com](mailto:eifertingerlukas@gmail.com)
+* **Email:** [eifertingerlukas@gmail.com](mailto:eifertingerl@gmail.com)
 
 > **Copyright Notice:** If there are any copyright issues regarding the content of my repositories, please contact me directly via email. I will take immediate action to resolve any concerns.
