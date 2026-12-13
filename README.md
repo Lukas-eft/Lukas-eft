@@ -24,6 +24,6 @@ I am a student building web applications, desktop utilities, and interactive too
 
 ### Contact & Copyright
 * **GitHub:** [github.com/Lukas-eft](https://github.com/Lukas-eft)
-* **Email:** [eifertingerlukas@gmail.com](mailto:eifertingerl@gmail.com)
+* **Email:** [eifertingerl@gmail.com](mailto:eifertingerl@gmail.com)
 
 > **Copyright Notice:** If there are any copyright issues regarding the content of my repositories, please contact me directly via email. I will take immediate action to resolve any concerns.
